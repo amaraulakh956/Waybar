@@ -1,0 +1,86 @@
+* {
+    font-family: "JetBrains Mono", "Symbols Nerd Font";
+    font-size: 13px;
+}
+
+#waybar {
+    background: rgba(10, 10, 10, 0.75);
+    color: #e1e2e9;
+}
+
+tooltip {
+    background: #111318;
+    border: 1px solid #8e9099;
+    border-radius: 6px;
+}
+tooltip label {
+    color: #e1e2e9;
+    padding: 4px 8px;
+}
+
+/* LEFT MODULES */
+#workspaces button {
+    color: #8e9099;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-radius: 0px;
+}
+#workspaces button:hover {
+    background-color: #43474e;
+}
+#workspaces button.active {
+    color: #a8c8ff;
+}
+
+/* CENTER MODULES */
+#custom-mediaplayer {
+    color: #e1e2e9;
+    margin-right: 8px;
+}
+#custom-cava {
+    color: #a8c8ff;
+    margin-left: 8px;
+}
+#clock {
+    color: #e1e2e9;
+}
+
+/* SEPARATOR */
+#custom-separator {
+    color: #8e9099;
+    margin: 0 8px;
+}
+
+/* RIGHT MODULES */
+#custom-volume {
+    color: #dbbce1;
+    margin-right: 4px;
+}
+#network {
+    color: #bdc7dc;
+    margin-right: 4px;
+}
+#custom-bluetooth {
+    color: #bdc7dc;
+    margin-right: 4px;
+}
+#battery {
+    margin-right: 4px;
+}
+#tray {
+    padding-left: 4px;
+    margin-right: 4px;
+}
+#custom-powermenu {
+    color: #ffb4ab;
+}
+#custom-kernel {
+color: #54487a;
+margin-right: 8px;
+}
+#battery.warning {
+color: #eab308;
+}
+#battery.critical {
+color: #f43f5e;
+}
